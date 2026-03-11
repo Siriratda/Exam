@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storemesh Responsive</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <div class="browser-chrome">
+        <div class="chrome-row-1">
+            <span class="title-label">TITLE</span>
+            <span class="no-label">NO.</span>
+        </div>
+        <div class="chrome-row-2">
+            <div class="nav-icons">
+                <button>&#10229;</button>
+                <button>&#10230;</button>
+                <button>&#8962;</button>
+            </div>
+            <div class="url-bar-container">
+                <div class="url-input"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="app-wrapper">
+        <header class="main-header">
+            <div class="logo-section">
+                <div class="logo-box"></div>
+                <img src="picture/logo.png" alt="Storemesh Logo" class="main-logo">
+                <!-- <div class="logo-text">
+                    <strong>Storemesh</strong>
+                    <span>Connecting Business</span>
+                </div> -->
+            </div>
+
+            <nav class="desktop-menu">
+                <a href="#">menu 1</a>
+                <a href="#">menu 2</a>
+                <a href="#">menu 3</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search">
+                </div>
+                <div class="grid-icon">:::</div>
+                <div class="profile-circle">A</div>
+                <button class="mobile-menu-btn" id="menuToggle">&#9776;</button>
+            </div>
+        </header>
+
+        <div class="content-body">
+            <aside class="sidebar" id="sidebar">
+                <h3>Filter</h3>
+                <div class="filter-select">
+                    <select>
+                        <option></option>
+                    </select>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <div class="content-top">
+                    <h2>Data</h2>
+                    <div class="sort-by">
+                        Sort by <span class="arrow-down">▼</span>
+                    </div>
+                </div>
+
+                <div class="data-grid">
+                    <div class="data-row"></div>
+                    <div class="data-row"></div>
+                    <div class="data-row"></div>
+                    <div class="data-row"></div>
+                    <div class="data-row"></div>
+                    <div class="data-row"></div>
+                    <div class="data-row"></div>
+                </div>
+
+                <div class="pagination-container">
+                    <div class="pagination">
+                        <button>&lt;</button>
+                        <button class="active">1</button>
+                        <button>&gt;</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>
